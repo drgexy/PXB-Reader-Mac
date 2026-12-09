@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pxb-slide-reader"
+version = "0.2.1"
+description = "Read SQLite-based PXB pathology slides and export original JPEG tiles to pyramidal TIFF."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10", "tifffile>=2024.8.30", "imagecodecs>=2024.6.1"]
+
+[project.scripts]
+pxb-reader = "pxb_reader:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["pxb_reader"]
